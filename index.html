@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudHost — Fast & Reliable Hosting</title>
+  <meta name="description" content="CloudHost is a clean HTML landing page for hosting companies: features, pricing, and comparison table.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="assets/images/hero.png" alt="Logo" style="height:32px;width:32px;border-radius:8px;object-fit:cover">
+      <strong>Template Studio</strong>
+    </div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#compare">Compare</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary" href="#cta">Get Started</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container" style="display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center">
+    <div>
+      <div class="badge">99.99% Uptime</div>
+      <h1>Fast & Reliable Hosting for Modern Apps</h1>
+      <p>CloudHost is a lightweight HTML landing page tailored for hosting companies and infrastructure services. Clean sections, quick to customize.</p>
+      <div style="margin-top:16px;display:flex;gap:12px">
+        <a class="btn btn-primary" href="#pricing">View Pricing</a>
+        <a class="btn btn-ghost" href="#features">Explore Features</a>
+      </div>
+    </div>
+    <div>
+      <img src="assets/images/hero.png" style="width:100%;border-radius:16px;border:1px solid #e2e8f0">
+    </div>
+  </div>
+</section>
+
+<section id="features" style="padding:72px 0;background:#fff">
+  <div class="container">
+    <h2 style="font-size:36px;margin:0 0 8px">Everything you need to deploy with confidence</h2>
+    <p style="color:#64748b;margin:0 0 24px">Optimized for conversions with clear value props.</p>
+    <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+      <div class="card"><div style="color:#3B82F6;font-weight:600">Blazing Speed</div><p style="color:#475569">NVMe SSDs and global CDN deliver top-tier performance.</p></div>
+      <div class="card"><div style="color:#3B82F6;font-weight:600">Secure by Default</div><p style="color:#475569">Free SSL, DDoS protection, and daily backups.</p></div>
+      <div class="card"><div style="color:#3B82F6;font-weight:600">One‑Click Deploys</div><p style="color:#475569">Git-based deployments with rollbacks and logs.</p></div>
+    </div>
+    <img src="assets/images/compare.png" style="width:100%;border-radius:16px;border:1px solid #e2e8f0;margin-top:24px">
+  </div>
+</section>
+
+<section id="pricing" style="padding:72px 0">
+  <div class="container">
+    <h2 style="font-size:36px;margin:0 0 8px">Simple pricing</h2>
+    <p style="color:#64748b;margin:0 0 24px">Pick the plan that fits your workload.</p>
+    <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+      <div class="card">
+        <div class="badge">Starter</div>
+        <div style="font-size:32px;font-weight:800;margin:8px 0">$5<span style="font-size:16px;color:#64748b">/mo</span></div>
+        <ul style="color:#475569;line-height:1.9;margin:0;padding-left:18px">
+          <li>1 vCPU · 1GB RAM</li>
+          <li>25GB NVMe</li>
+          <li>1TB Bandwidth</li>
+        </ul>
+        <a class="btn btn-primary" style="margin-top:12px" href="#cta">Choose</a>
+      </div>
+      <div class="card" style="border:2px solid #3B82F6">
+        <div class="badge" style="background:#dbeafe;color:#1e40af">Pro</div>
+        <div style="font-size:32px;font-weight:800;margin:8px 0">$15<span style="font-size:16px;color:#64748b">/mo</span></div>
+        <ul style="color:#475569;line-height:1.9;margin:0;padding-left:18px">
+          <li>2 vCPU · 4GB RAM</li>
+          <li>80GB NVMe</li>
+          <li>4TB Bandwidth</li>
+        </ul>
+        <a class="btn btn-primary" style="margin-top:12px" href="#cta">Choose</a>
+      </div>
+      <div class="card">
+        <div class="badge">Teams</div>
+        <div style="font-size:32px;font-weight:800;margin:8px 0">$35<span style="font-size:16px;color:#64748b">/mo</span></div>
+        <ul style="color:#475569;line-height:1.9;margin:0;padding-left:18px">
+          <li>4 vCPU · 8GB RAM</li>
+          <li>200GB NVMe</li>
+          <li>10TB Bandwidth</li>
+        </ul>
+        <a class="btn btn-primary" style="margin-top:12px" href="#cta">Choose</a>
+      </div>
+    </div>
+    <img src="assets/images/pricing.png" style="width:100%;border-radius:16px;border:1px solid #e2e8f0;margin-top:24px">
+  </div>
+</section>
+
+<section id="compare" style="padding:72px 0;background:#fff">
+  <div class="container">
+    <h2 style="font-size:36px;margin:0 0 8px">Compare features</h2>
+    <p style="color:#64748b;margin:0 0 24px">Clear and simple comparison table.</p>
+    <div class="card">
+      <div style="overflow-x:auto">
+      <table class="table">
+        <thead>
+          <tr><th>Feature</th><th>Starter</th><th>Pro</th><th>Teams</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>SSD Storage</td><td>25GB</td><td>80GB</td><td>200GB</td></tr>
+          <tr><td>Backups</td><td>Weekly</td><td>Daily</td><td>Hourly</td></tr>
+          <tr><td>Email</td><td>Add‑on</td><td>Included</td><td>Included</td></tr>
+          <tr><td>Support</td><td>Standard</td><td>Priority</td><td>24/7</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding:72px 0">
+  <div class="container" style="max-width:900px">
+    <h2 style="font-size:36px;margin:0 0 16px">FAQ</h2>
+    <details class="card"><summary style="cursor:pointer;font-weight:600">Can I use this for client projects?</summary><p style="color:#475569;margin-top:8px">Yes, under the marketplace regular/extended license terms.</p></details>
+    <details class="card" style="margin-top:12px"><summary style="cursor:pointer;font-weight:600">Is it responsive?</summary><p style="color:#475569;margin-top:8px">Absolutely. The layout adapts to phones, tablets, and desktops.</p></details>
+    <details class="card" style="margin-top:12px"><summary style="cursor:pointer;font-weight:600">Any build tools?</summary><p style="color:#475569;margin-top:8px">No build tools required—plain HTML/CSS/JS for quick customization.</p></details>
+  </div>
+</section>
+
+<section id="cta" style="padding:72px 0;background:#fff;text-align:center">
+  <div class="container">
+    <h2 style="font-size:32px;margin:0">Ready to migrate?</h2>
+    <p style="color:#64748b;margin:8px 0 16px">Grab the template, drop in your brand, and go live.</p>
+    <a class="btn btn-primary" href="#">Download Template</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+    <div style="display:flex;align-items:center;gap:12px">
+      <div style="height:28px;width:28px;border-radius:6px;background:#3B82F6"></div>
+      <span>© 2025 Template Studio · Demo content</span>
+    </div>
+    <div>HTML · No build tools</div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

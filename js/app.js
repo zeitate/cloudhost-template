@@ -1,0 +1,1 @@
+document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{}));
